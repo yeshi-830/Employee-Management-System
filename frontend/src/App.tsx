@@ -1851,7 +1851,7 @@ function Card({ title, children }: { title: string; children: React.ReactNode })
       </div>o
       {children}
     </section>
-  );t
+  );
 }
 
 function createDefaultEmployeeForm(departmentId = ''): EmployeeFormState {
