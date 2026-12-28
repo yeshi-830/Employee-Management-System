@@ -1848,7 +1848,7 @@ function Card({ title, children }: { title: string; children: React.ReactNode })
     <section className="card-panel">
       <div className="panel-header">
         <h3>{title}</h3>
-      </div>o
+      </div>
       {children}
     </section>
   );
