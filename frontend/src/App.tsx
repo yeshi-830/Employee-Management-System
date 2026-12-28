@@ -1840,7 +1840,7 @@ function StatCard({
       </div>
       <strong className="stat-value">{value}</strong>
       <span className="stat-detail">{detail}</span>
-    </div>
+    </div>c
   );
 }
 function Card({ title, children }: { title: string; children: React.ReactNode }) {
