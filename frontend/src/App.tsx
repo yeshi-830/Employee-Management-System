@@ -1831,7 +1831,7 @@ function StatCard({
   detail: string;
   icon: React.ReactNode;
   tone: 'blue' | 'green' | 'amber' | 'violet';
-}) {xmxxxxxxx
+}) {
   return (
     <div className={`stat-card dashboard-stat ${tone}`}>
       <div className="stat-card-top">
@@ -1842,8 +1842,7 @@ function StatCard({
       <span className="stat-detail">{detail}</span>
     </div>
   );
-}d
-
+}
 function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="card-panel">
