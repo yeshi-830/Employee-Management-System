@@ -1842,7 +1842,7 @@ function StatCard({
       <span className="stat-detail">{detail}</span>
     </div>
   );
-}
+}nh
 function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="card-panel">
