@@ -1850,7 +1850,7 @@ function Card({ title, children }: { title: string; children: React.ReactNode })
         <h3>{title}</h3>
       </div>
       {children}
-    </section>
+    </section>z
   );
 }
 
