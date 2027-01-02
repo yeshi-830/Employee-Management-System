@@ -1908,4 +1908,4 @@ function startOfToday() {
   return today;
 }
 
-export default App;s
+export default App;
